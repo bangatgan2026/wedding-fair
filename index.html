@@ -1,0 +1,1300 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>전국 웨딩박람회 가이드 · 2027</title>
+<meta name="description" content="2027년 1월 전국 주요 웨딩박람회 일정, 지역별 건물 사진, 스드메 현실 총액 계산기, 14일 청약철회 날짜 계산기, 현장 질문 체크리스트를 한곳에 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="전국 웨딩박람회 가이드">
+<meta property="og:title" content="전국 웨딩박람회 가이드 · 2027">
+<meta property="og:description" content="전국 웨딩박람회 일정과 건물 사진, 스드메 추가금·청약철회 계산기까지 한 번에 확인하세요.">
+<meta property="og:url" content="https://wedding.bangatgan.kr/">
+<meta property="og:image" content="https://wedding.bangatgan.kr/hero-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전국 웨딩박람회 가이드 · 2027">
+<meta name="twitter:description" content="전국 웨딩박람회 일정과 스드메 현실 총액 계산기, 계약 방어 체크리스트">
+<meta name="twitter:image" content="https://wedding.bangatgan.kr/hero-cover.jpg">
+<link rel="canonical" href="https://wedding.bangatgan.kr/">
+<style>
+:root {
+  --bg: #FFFFFF;
+  --bg-soft: #F6F8FC;
+  --surface: #FFFFFF;
+  --ink: #0F172A;
+  --ink-2: #334155;
+  --ink-3: #64748B;
+  --line: #E2E8F0;
+  --line-strong: #CBD5E1;
+  --rose: #E11D48;
+  --rose-dark: #BE123C;
+  --rose-bg: #FFF1F2;
+  --sky-bg: #EFF6FF;
+  --sky: #1D4ED8;
+  --ok: #047857;
+  --ok-bg: #ECFDF5;
+  --warn: #B91C1C;
+  --warn-bg: #FEF2F2;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0B1120;
+    --bg-soft: #111827;
+    --surface: #1E293B;
+    --ink: #F8FAFC;
+    --ink-2: #E2E8F0;
+    --ink-3: #94A3B8;
+    --line: #334155;
+    --line-strong: #475569;
+    --rose: #FB7185;
+    --rose-dark: #F43F5E;
+    --rose-bg: rgba(244, 63, 94, 0.16);
+    --sky-bg: rgba(59, 130, 246, 0.16);
+    --sky: #93C5FD;
+    --ok: #6EE7B7;
+    --ok-bg: rgba(16, 185, 129, 0.16);
+    --warn: #FCA5A5;
+    --warn-bg: rgba(239, 68, 68, 0.16);
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+.topbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.brand-badge {
+  background: var(--rose);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+.top-meta {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ok);
+  background: var(--ok-bg);
+  padding: 5px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Magazine Cover Hero */
+.hero-wrap {
+  background: linear-gradient(135deg, #E0F2FE 0%, #FCE7F3 52%, #FFF1F2 100%);
+  border-bottom: 1px solid var(--line);
+}
+.hero {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 20px 32px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.hero-photo {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  aspect-ratio: 3 / 4;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+  background: #DCEEFF;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+.hero-issue {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--rose);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 6px 14px rgba(225, 29, 72, 0.35);
+}
+.hero-text {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.hero-pill {
+  display: inline-block;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 13px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(29px, 6.2vw, 46px);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: #0F172A;
+  margin: 0 0 14px;
+}
+.hero h1 em {
+  font-style: normal;
+  color: #E11D48;
+}
+.hero p {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.62;
+  color: #1E293B;
+  margin: 0 0 22px;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.stat-box {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 14px;
+  padding: 13px 8px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.stat-num {
+  font-size: 22px;
+  font-weight: 900;
+  color: #E11D48;
+  line-height: 1.15;
+  display: block;
+}
+.stat-lbl {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #334155;
+  display: block;
+  margin-top: 3px;
+}
+
+/* Main */
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px calc(64px + var(--safe-b));
+}
+
+/* Mode Tabs */
+.mode-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 22px 0 8px;
+  background: var(--bg-soft);
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+.mode-tab {
+  min-height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.mode-tab.active {
+  background: var(--rose);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.25);
+}
+
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* Filters */
+.controls {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin: 14px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.chip-row {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  justify-content: flex-start;
+  min-width: 0;
+}
+.chip-row::-webkit-scrollbar { display: none; }
+.chip-btn {
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0 15px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.chip-btn.active {
+  background: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+}
+.type-row .chip-btn {
+  min-height: 36px;
+  font-size: 12.5px;
+  padding: 0 12px;
+}
+.type-row .chip-btn.active {
+  background: var(--rose);
+  color: #FFFFFF;
+  border-color: var(--rose);
+}
+.search-box {
+  position: relative;
+  min-width: 0;
+}
+.search-box input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px 0 40px;
+  background: var(--surface);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  outline: none;
+}
+.search-box input:focus { border-color: var(--rose); }
+.search-box svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--ink-3);
+}
+
+.result-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 4px 12px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.fav-toggle {
+  min-height: 40px;
+  padding: 0 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.fav-toggle.active {
+  background: var(--rose-bg);
+  border-color: var(--rose);
+  color: var(--rose);
+}
+
+/* Cards with Venue Photos */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+.card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+}
+.card-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-soft);
+  overflow: hidden;
+  cursor: pointer;
+}
+.card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+.card-badge.type-hall { background: #1D4ED8; }
+.card-badge.type-dept { background: #E11D48; }
+.card-badge.type-honey { background: #0284C7; }
+.card-badge.type-salon { background: #7C3AED; }
+.fav-float {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.94);
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+.fav-float.saved { color: #E11D48; }
+
+.card-body {
+  padding: 20px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+.card-place {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--rose);
+  margin: 0 0 6px;
+}
+.card-title {
+  font-size: 18.5px;
+  font-weight: 800;
+  line-height: 1.34;
+  color: var(--ink);
+  margin: 0 0 11px;
+  cursor: pointer;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+.card-date {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  background: var(--sky-bg);
+  padding: 7px 13px;
+  border-radius: 999px;
+  margin: 0 0 9px;
+  display: inline-block;
+  align-self: center;
+}
+.card-addr {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin: 0 0 11px;
+  word-break: keep-all;
+}
+.card-fit {
+  width: 100%;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ok);
+  background: var(--ok-bg);
+  padding: 9px 12px;
+  border-radius: 10px;
+  margin: 0 0 16px;
+  line-height: 1.48;
+  word-break: keep-all;
+}
+.card-actions {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+.btn-primary {
+  flex: 1;
+  min-height: 48px;
+  padding: 0 16px;
+  background: var(--rose);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.14s ease, transform 0.12s ease;
+}
+.btn-primary:hover { background: var(--rose-dark); }
+.btn-primary:active { transform: scale(0.985); }
+.btn-ghost {
+  min-height: 48px;
+  padding: 0 16px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.empty {
+  padding: 48px 16px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--ink-2);
+  background: var(--bg-soft);
+  border-radius: 16px;
+}
+
+/* Tools */
+.tool-subtabs {
+  display: flex;
+  gap: 8px;
+  padding: 14px 0 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tool-subtab {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 800;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.tool-subtab.active {
+  background: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+}
+.tool-box { display: none; }
+.tool-box.active { display: block; }
+.tool-card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+.tool-card h2 {
+  font-size: 21px;
+  font-weight: 900;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+.tool-lead {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin: 0 0 18px;
+  line-height: 1.6;
+}
+.calc-summary {
+  background: var(--rose-bg);
+  border: 1.5px solid rgba(225, 29, 72, 0.28);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+}
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-2);
+  padding: 3px 0;
+}
+.calc-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(225, 29, 72, 0.22);
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.calc-total strong {
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--rose);
+}
+.input-group { margin-bottom: 14px; }
+.input-group label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+.input-group input, .input-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  background: var(--bg-soft);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+.check-list { border-top: 1.5px solid var(--line); }
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.check-item input[type="checkbox"] {
+  width: 21px;
+  height: 21px;
+  margin-top: 2px;
+  accent-color: var(--rose);
+  flex-shrink: 0;
+}
+.check-text { flex: 1; min-width: 0; }
+.check-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  display: block;
+}
+.check-sub {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  display: block;
+  margin-top: 3px;
+}
+.check-amt {
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--rose);
+  white-space: nowrap;
+}
+.check-item.checked .check-title {
+  color: var(--ink-3);
+  text-decoration: line-through;
+}
+.stop-box {
+  background: var(--warn-bg);
+  border: 1.5px solid rgba(185, 28, 28, 0.28);
+  border-radius: 12px;
+  padding: 15px 16px;
+  margin-top: 16px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--warn);
+  line-height: 1.6;
+}
+.stop-box strong { display: block; font-size: 14.5px; font-weight: 900; margin-bottom: 4px; }
+.result-banner {
+  background: var(--sky-bg);
+  border: 1.5px solid rgba(29, 78, 216, 0.22);
+  border-radius: 14px;
+  padding: 18px;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.result-banner .big-date {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--sky);
+  display: block;
+  margin: 5px 0 8px;
+}
+.source-note {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  margin-top: 12px;
+}
+
+/* Footer */
+.notice {
+  margin-top: 36px;
+  padding: 20px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  line-height: 1.68;
+  text-align: center;
+}
+.notice strong { color: var(--ink); font-weight: 800; }
+.notice p { margin: 0 0 6px; }
+.notice p:last-child { margin-bottom: 0; }
+
+/* Sheet Modal */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.62);
+  z-index: 40;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.backdrop.open { opacity: 1; pointer-events: auto; }
+.sheet {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 22px 22px 0 0;
+  padding-bottom: calc(26px + var(--safe-b));
+  transform: translateY(24px);
+  transition: transform 0.22s ease;
+}
+.backdrop.open .sheet { transform: translateY(0); }
+.sheet-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+.sheet-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sheet-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(15, 23, 42, 0.72);
+  color: #FFFFFF;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+.sheet-body { padding: 20px 22px 0; }
+.sheet-region {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--rose);
+  margin-bottom: 4px;
+}
+.sheet h3 {
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0 0 14px;
+}
+.sheet-facts {
+  border-top: 1.5px solid var(--line);
+  border-bottom: 1.5px solid var(--line);
+  margin-bottom: 14px;
+}
+.fact-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+  gap: 14px;
+}
+.fact-row:last-child { border-bottom: none; }
+.fact-k { color: var(--ink-3); font-weight: 700; flex-shrink: 0; }
+.fact-v { color: var(--ink); font-weight: 800; text-align: right; }
+.sheet-fit {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--bg-soft);
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+.sheet-fit strong { color: var(--ink); font-weight: 800; }
+.sheet-cta-note {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  margin: 10px 0 0;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (min-width: 760px) {
+  .hero {
+    padding: 40px 28px 44px;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 44px;
+  }
+  .hero-text { text-align: left; }
+  .hero-photo { max-width: 380px; margin: 0 0 0 auto; }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .chip-row { justify-content: center; }
+  .backdrop { align-items: center; }
+  .sheet { border-radius: 22px; overflow: hidden; }
+}
+@media (min-width: 1040px) {
+  .grid { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-badge">2027</span>
+      전국 웨딩박람회 가이드
+    </div>
+    <div class="top-meta">● 2027.01.01 점검완료</div>
+  </div>
+</header>
+
+<section class="hero-wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <span class="hero-pill">2027년 1월 전국 주요 일정 총정리</span>
+      <h1>설렘은 그대로,<br><em>추가금 걱정 없이</em> 비교하기</h1>
+      <p>무료 초대권 신청부터 스드메 추가금 계산기, 14일 청약철회 날짜까지 한 곳에서 바로 확인하세요.</p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-num">15곳</span>
+          <span class="stat-lbl">1월 주요 일정</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">87.8%</span>
+          <span class="stat-lbl">추가금 경험률*</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">96.1%</span>
+          <span class="stat-lbl">환급·위약금 분쟁*</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <span class="hero-issue">JAN 2027 COVER</span>
+      <img src="hero-cover.jpg" alt="2027 전국 웨딩박람회 표지 화보 신부">
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="mode-tabs" role="tablist">
+    <button type="button" class="mode-tab active" data-panel="fairsPanel">지역별 박람회 (15)</button>
+    <button type="button" class="mode-tab" data-panel="toolsPanel">계약 방어 도구함 (3)</button>
+  </div>
+
+  <!-- PANEL 1 -->
+  <section class="panel active" id="fairsPanel">
+    <div class="controls">
+      <div class="chip-row" id="regionRow" aria-label="지역 선택"></div>
+      <div class="chip-row type-row" id="typeRow" aria-label="성격 선택"></div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="searchInput" type="search" placeholder="지역·건물명 검색 (예: 잠실, SETEC, 수원, 부산)">
+      </div>
+    </div>
+
+    <div class="result-info">
+      <span id="resultCount">총 15개 행사</span>
+      <button type="button" class="fav-toggle" id="favOnlyBtn">찜한 행사 (<span id="favCount">0</span>)</button>
+    </div>
+
+    <section class="grid" id="fairGrid" aria-live="polite"></section>
+  </section>
+
+  <!-- PANEL 2 -->
+  <section class="panel" id="toolsPanel">
+    <div class="tool-subtabs">
+      <button type="button" class="tool-subtab active" data-tool="calcTool">01. 스드메 추가금 계산기</button>
+      <button type="button" class="tool-subtab" data-tool="refundTool">02. 14일 청약철회 계산기</button>
+      <button type="button" class="tool-subtab" data-tool="checkTool">03. 현장 질문 체크리스트</button>
+    </div>
+
+    <div class="tool-box active" id="calcTool">
+      <div class="tool-card">
+        <h2>스드메 현실 총액 계산기</h2>
+        <p class="tool-lead">한국소비자원 조사 기준 스드메 기본 계약금은 평균 346만 원이지만 최종 결제액은 520만 원(+50.2%)으로 늘었습니다. 빠지기 쉬운 추가금을 눌러 현실 예산을 확인하세요.</p>
+        <div class="calc-summary">
+          <div class="calc-row"><span>기본 패키지 예상가</span><span id="baseDisp">346만 원</span></div>
+          <div class="calc-row"><span>선택한 추가금 합계</span><span id="extraDisp">+0만 원</span></div>
+          <div class="calc-total"><span>현실 예상 총액</span><strong id="totalDisp">346만 원</strong></div>
+        </div>
+        <div class="input-group">
+          <label for="basePrice">내 견적 기본가 (만 원)</label>
+          <input type="number" id="basePrice" min="0" max="5000" step="10" value="346">
+        </div>
+        <div class="check-list" id="extraList"></div>
+        <p class="source-note">* 한국소비자원·공정거래위원회 공개 실태조사 평균 참고 (실제 금액은 업체·지역별 상이).</p>
+      </div>
+    </div>
+
+    <div class="tool-box" id="refundTool">
+      <div class="tool-card">
+        <h2>가계약 14일 청약철회 날짜 계산기</h2>
+        <p class="tool-lead">박람회 같은 임시 전시장에서 맺은 방문판매 계약은 원칙적으로 계약서를 받은 날부터 14일 이내 청약철회를 따져 볼 수 있습니다.</p>
+        <div class="input-group">
+          <label for="contractDate">계약서 받은 날짜 (또는 계약일)</label>
+          <input type="date" id="contractDate">
+        </div>
+        <div class="input-group">
+          <label for="contractPlace">계약 장소 유형</label>
+          <select id="contractPlace">
+            <option value="expo">임시 전시장·컨벤션·백화점 행사장 (박람회)</option>
+            <option value="shop">업체 상설 본사·매장 직접 방문 계약</option>
+          </select>
+        </div>
+        <div class="result-banner" id="refundResult"></div>
+        <div class="stop-box">
+          <strong>이 대답이 나오면 계약서를 쓰기 전에 멈추세요!</strong>
+          "오늘만 적용되는 조건이라 지금 결제하셔야 해요", "가계약금은 어떤 경우에도 환불 안 됩니다", "세부 추가금은 본식 전에 안내해 드릴게요."
+        </div>
+      </div>
+    </div>
+
+    <div class="tool-box" id="checkTool">
+      <div class="tool-card">
+        <h2>박람회 현장 질문 체크리스트</h2>
+        <p class="tool-lead">상담 테이블에 앉았을 때 폰으로 하나씩 체크하며 물어보세요. 자동 저장됩니다. (현재 <strong id="checkProgress">0 / 7</strong> 완료)</p>
+        <div class="check-list" id="questionList"></div>
+        <div class="stop-box">
+          <strong>보증인원 체크!</strong>
+          웨딩홀의 68.3%가 계약 후 보증인원 축소를 허용하지 않았습니다. 확정 인원이 아니라 <strong>최소 확실한 인원</strong>으로 협상하세요.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="notice">
+    <p><strong>안내 및 제휴 고지</strong> · 본 페이지의 무료 초대권 링크로 예약이 완료되면 운영자에게 소정의 제휴 수수료가 지급될 수 있습니다.</p>
+    <p>카드에 표시된 건물·공간 이미지는 이해를 돕기 위한 대표 이미지이며, 실제 세부 행사 시간·혜택은 이동한 공식 접수 화면에서 최종 확인해 주세요.</p>
+    <p>* 통계 출처: 한국소비자원 공개 실태조사</p>
+  </footer>
+</main>
+
+<div class="backdrop" id="backdrop" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-cover">
+      <img id="sheetImg" src="venue-hall.jpg" alt="행사장 대표 이미지">
+      <button type="button" class="sheet-close" id="sheetClose" aria-label="닫기">&times;</button>
+    </div>
+    <div class="sheet-body">
+      <div class="sheet-region" id="sheetRegion"></div>
+      <h3 id="sheetTitle"></h3>
+      <div class="sheet-facts" id="sheetFacts"></div>
+      <div class="sheet-fit" id="sheetFit"></div>
+      <a class="btn-primary" id="sheetLink" href="https://replyalba.com/pt/UwE0NYWXmJ" target="_blank" rel="nofollow sponsored noopener noreferrer" style="width:100%;">무료 초대권 신청하기</a>
+      <p class="sheet-cta-note">
+        제휴 접수 화면으로 이동합니다.<br>
+        제휴 링크 포함 · 예약 시 운영자에게 수수료가 지급될 수 있습니다.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+const FALLBACK_URL = "https://replyalba.com/pt/UwE0NYWXmJ";
+
+const TYPE_META = {
+  "대형 전시장": { img: "venue-hall.jpg", cls: "type-hall" },
+  "백화점·가전": { img: "venue-dept.jpg", cls: "type-dept" },
+  "신혼여행·혼수": { img: "venue-honey.jpg", cls: "type-honey" },
+  "초대전·본사": { img: "venue-salon.jpg", cls: "type-salon" }
+};
+
+const FAIRS = [
+  { id: "at_seoul", img: "v-at.jpg", region: "서울", type: "대형 전시장", place: "양재 aT센터", date: "2027.01.30(토) ~ 01.31(일)", addr: "서울 서초구 강남대로 27 양재 aT센터 특별행사장", title: "aT센터 서울 대형 웨딩페스티벌", fit: "추천: 웨딩홀·스드메·허니문을 한 번에 비교하려는 예비부부", skip: "이미 홀과 스드메 계약을 모두 마쳤다면 생략해도 됩니다.", url: "https://replyalba.com/pt/FnDm5C48BS" },
+  { id: "setec_seoul", img: "venue-hall.jpg", region: "서울", type: "대형 전시장", place: "학여울 SETEC", date: "2027.01.16(토) ~ 01.17(일)", addr: "서울 강남구 남부순환로 3104 SETEC 컨벤션센터 2층", title: "서울 세텍 대형 웨딩박람회", fit: "추천: 강남·송파권 웨딩홀과 스드메를 하루에 둘러보고 싶은 분", skip: "단독 소규모 웨딩이나 한 곳만 조용히 상담하고 싶다면 부담스러울 수 있습니다.", url: FALLBACK_URL },
+  { id: "yongsan_ipark", img: "v-yongsan.jpg", region: "서울", type: "대형 전시장", place: "용산 아이파크몰", date: "2027.01.16(토) ~ 01.17(일)", addr: "서울 용산구 한강대로23길 55 리빙파크 5층 특별행사장", title: "용산 아이파크몰 대형 웨딩박람회", fit: "추천: KTX·지하철 접근성이 좋아 수도권·지방 겸용으로 오시는 커플", skip: "주차 혼잡이 싫다면 대중교통 방문을 권합니다.", url: FALLBACK_URL },
+  { id: "jamsil_lotte", img: "v-jamsil.jpg", region: "서울", type: "백화점·가전", place: "잠실 롯데백화점", date: "2027.01.09(토) ~ 01.10(일)", addr: "서울 송파구 올림픽로 240 롯데백화점 잠실점 10층", title: "더셜리 웨딩 잠실 롯데백화점 웨딩페어", fit: "추천: 예물·가전·혼수를 백화점 혜택과 같이 묶어 보고 싶은 분", skip: "가전 구매 계획이 없다면 대형 전시장 비교가 더 폭넓습니다.", url: "https://replyalba.com/pt/KW37QBy9Sr" },
+  { id: "jamsil_hm", img: "venue-honey.jpg", region: "서울", type: "신혼여행·혼수", place: "잠실 롯데백화점", date: "2027.01.09(토) ~ 01.10(일)", addr: "서울 송파구 올림픽로 240 롯데백화점 잠실점 10층", title: "서울 잠실 롯데백화점 신혼여행 페어", fit: "추천: 홀·스드메는 끝냈고 허니문 일정·견적만 따로 보고 싶은 분", skip: "신혼여행 시기가 아직 미정이라면 견적 변동이 클 수 있습니다.", url: "https://replyalba.com/pt/KW37QxXb1b" },
+  { id: "diheir", img: "v-diheir.jpg", region: "서울", type: "신혼여행·혼수", place: "청담 디에르 라운지", date: "2027.01.09(토) ~ 01.10(일)", addr: "서울 강남구 도산대로59길 16 B1층 디에르", title: "디에르 주얼리 청담 웨딩 특별전", fit: "추천: 웨딩밴드·예물을 청담권에서 차분하게 비교하고 싶은 커플", skip: "홀·스드메 전체 상담이 목적이라면 종합 박람회가 맞습니다.", url: "https://replyalba.com/pt/UVQxyaaGDI" },
+  { id: "direct_wd", img: "venue-salon.jpg", region: "서울", type: "초대전·본사", place: "압구정 서울본사", date: "2027.01.01 ~ 01.31 (상시)", addr: "서울 강남구 도산대로 221 8층 압구정 서울본사", title: "다이렉트 결혼준비 웨딩박람회", fit: "추천: 주말 일정 맞추기 어렵거나 상시 본사 상담을 원하는 분", skip: "여러 업체 부스를 한 자리에서 비교하는 대형 행사는 아닙니다.", url: FALLBACK_URL },
+  { id: "suwon_conv", img: "v-suwon.jpg", region: "경기·인천", type: "대형 전시장", place: "수원컨벤션센터", date: "2027년 1월 회차 (접수처 확인)", addr: "경기 수원시 영통구 광교중앙로 140 일대", title: "수원컨벤션센터 레브웨딩박람회", fit: "추천: 수원·용인·광교권 웨딩홀과 스드메를 함께 알아보시는 분", skip: "정확한 회차 시간은 신청 페이지에서 먼저 확인하세요.", url: "https://replyalba.com/pt/UVQxybfT29" },
+  { id: "dongtan_lotte", img: "v-dongtan.jpg", region: "경기·인천", type: "백화점·가전", place: "동탄 롯데백화점", date: "2027.01.16(토) ~ 01.17(일)", addr: "경기 화성시 동탄역로 160 롯데백화점 동탄점 6층", title: "동탄 롯데백화점 레브웨딩박람회", fit: "추천: 화성·동탄·오산권 예비부부, 백화점 혼수 연계 희망자", skip: "서울권 예식을 준비 중이라면 서울 회차가 선택지가 많습니다.", url: "https://replyalba.com/pt/Wvaau2ByTo" },
+  { id: "hanam_star", img: "v-hanam.jpg", region: "경기·인천", type: "백화점·가전", place: "하남 스타필드", date: "2027년 1월 회차 (접수처 확인)", addr: "경기 하남시 미사대로 750 스타필드 하남 일대", title: "더셜리 웨딩 하남 스타필드 웨딩페어", fit: "추천: 하남·구리·강동권 커플, 주말 쇼핑 동선과 함께 보기 좋은 곳", skip: "인기 주말 오후엔 대기 시간이 생길 수 있습니다.", url: "https://replyalba.com/pt/UVQxyacBYc" },
+  { id: "pyeongtaek_ak", img: "v-pyeongtaek.jpg", region: "경기·인천", type: "백화점·가전", place: "평택 AK플라자", date: "2027.01.09(토) ~ 01.10(일)", addr: "경기 평택시 평택로 51 AK PLAZA 평택 6층", title: "평택 AK 대형 웨딩박람회", fit: "추천: 평택·안성·천안 북부권에서 가깝게 상담받고 싶은 커플", skip: "방문 전 원하는 웨딩홀 제휴 여부를 먼저 체크하세요.", url: FALLBACK_URL },
+  { id: "daegu_ssg", img: "v-daegu.jpg", region: "경상·부산", type: "백화점·가전", place: "대구 신세계백화점", date: "2027년 1월 회차 (접수처 확인)", addr: "대구 동구 동부로 149 신세계백화점 대구점 일대", title: "대구 신세계 라모르 웨딩박람회", fit: "추천: 대구·경산권 웨딩홀과 백화점 혼수를 한 번에 비교하려는 분", skip: "일정 확정 전 공식 접수 화면에서 개최 날짜를 확인해 주세요.", url: "https://replyalba.com/pt/Wvaau3BEDF" },
+  { id: "pohang_road", img: "v-pohang.jpg", region: "경상·부산", type: "초대전·본사", place: "포항", date: "2027년 1월 회차 (접수처 확인)", addr: "경북 포항시 일대 (세부 장소 접수처 확인)", title: "포항 웨딩로드 웨딩박람회", fit: "추천: 포항·경주권 지역 웨딩홀과 스드메를 집중 비교할 커플", skip: "대구·부산 대형 행사와 달리 지역 밀착 상담에 맞습니다.", url: "https://replyalba.com/pt/FWmprWsWRi" },
+  { id: "busan_knn", img: "v-busan.jpg", region: "경상·부산", type: "대형 전시장", place: "부산 KNN 방송국", date: "2027년 1월 회차 (접수처 확인)", addr: "부산 해운대구 센텀서로 30 KNN 일대", title: "부산 웨딩박람회 in KNN 방송국", fit: "추천: 부산·경남권 대표 대형 행사로 폭넓은 홀 비교가 필요한 분", skip: "혼잡을 피하려면 사전예약 후 오전 타임 방문을 권합니다.", url: FALLBACK_URL },
+  { id: "daejeon_hm", img: "venue-dept.jpg", region: "충청·제주", type: "신혼여행·혼수", place: "대전 갤러리아 타임월드", date: "2027년 1월 회차 (접수처 확인)", addr: "대전 서구 대덕대로 211 갤러리아 타임월드 일대", title: "대전 갤러리아 타임월드 신혼여행박람회", fit: "추천: 대전·세종·충청권에서 허니문 견적을 비교하려는 예비부부", skip: "웨딩홀·스드메 전체 상담이 목적이면 종합 박람회를 함께 보세요.", url: "https://replyalba.com/pt/KW37QzDxXA" }
+];
+
+const EXTRA_ITEMS = [
+  { id: "ex_raw", title: "스튜디오 원본·수정본 파일비", sub: "기본 패키지에 미포함인 경우가 많아요.", amt: 44 },
+  { id: "ex_dress", title: "드레스 업그레이드(라벨 추가금)", sub: "피팅 당일 기본 라인 외 선택 시 발생해요.", amt: 55 },
+  { id: "ex_helper", title: "웨딩 헬퍼비 (본식·촬영)", sub: "보통 현장에서 별도 현금 지급 조건이 많아요.", amt: 30 },
+  { id: "ex_fit", title: "드레스 피팅비 · 가봉비", sub: "투어·피팅 횟수에 따라 건당 청구됩니다.", amt: 15 },
+  { id: "ex_hair", title: "메이크업 얼리스타트 · 원장 지정", sub: "이른 예식 시간대나 지정 시 추가돼요.", amt: 16 },
+  { id: "ex_bouq", title: "본식 부케 · 생화 장식 업그레이드", sub: "계절 꽃이나 추가 연출 시 금액이 커져요.", amt: 25 }
+];
+
+const QUESTIONS = [
+  { id: "q1", title: "원본·수정본·헬퍼비까지 다 합친 '총액'이 얼마인가요?", sub: "기본가 말고 실제 최종 결제 금액을 종이에 적어 달라고 하세요." },
+  { id: "q2", title: "드레스 추가금 없이 고를 수 있는 라인이 몇 벌인가요?", sub: "추가금 없는 기본 라인 사진을 미리 보여 달라고 하세요." },
+  { id: "q3", title: "계약금 환불·위약금 규정을 서면으로 받을 수 있나요?", sub: "구두 약속은 분쟁 시 효력이 없으니 특약 문구를 사진 찍어 두세요." },
+  { id: "q4", title: "웨딩홀 보증인원 축소가 가능한가요, 마감은 언제인가요?", sub: "68.3%는 축소 불가입니다. 최소 확실한 인원으로 잡으세요." },
+  { id: "q5", title: "식대·대관료 외 꽃장식·연출·주차 추가 비용이 있나요?", sub: "부가세(VAT) 포함 여부까지 한 번에 확인하세요." },
+  { id: "q6", title: "스튜디오·업체가 폐업하거나 일정 변경 시 보상은 어떻게 되나요?", sub: "대체 업체 기준과 계약금 반환 조항을 체크하세요." },
+  { id: "q7", title: "오늘 당장 계약하지 않고 집에 가서 비교해도 되나요?", sub: "부담 없이 비교하라고 안내하는 곳이 보통 훨씬 투명합니다." }
+];
+
+const REGIONS = ["전체", "서울", "경기·인천", "경상·부산", "충청·제주"];
+const TYPES = ["전체", "대형 전시장", "백화점·가전", "신혼여행·혼수", "초대전·본사"];
+
+let activeRegion = "전체";
+let activeType = "전체";
+let favOnly = false;
+let query = "";
+
+document.querySelectorAll(".mode-tab").forEach(tab => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll(".mode-tab").forEach(t => t.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    tab.classList.add("active");
+    document.getElementById(tab.dataset.panel).classList.add("active");
+  });
+});
+
+document.querySelectorAll(".tool-subtab").forEach(tab => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll(".tool-subtab").forEach(t => t.classList.remove("active"));
+    document.querySelectorAll(".tool-box").forEach(b => b.classList.remove("active"));
+    tab.classList.add("active");
+    document.getElementById(tab.dataset.tool).classList.add("active");
+  });
+});
+
+function isSaved(id) { return localStorage.getItem("fav_" + id) === "1"; }
+function toggleSave(id) {
+  if (isSaved(id)) localStorage.removeItem("fav_" + id);
+  else localStorage.setItem("fav_" + id, "1");
+  updateFavCount();
+  renderFairs();
+}
+function updateFavCount() {
+  document.getElementById("favCount").textContent = FAIRS.filter(f => isSaved(f.id)).length;
+}
+
+function renderChips() {
+  const rRow = document.getElementById("regionRow");
+  rRow.innerHTML = REGIONS.map(r => `<button type="button" class="chip-btn ${r === activeRegion ? "active" : ""}" data-r="${r}">${r}</button>`).join("");
+  rRow.querySelectorAll(".chip-btn").forEach(b => {
+    b.addEventListener("click", () => { activeRegion = b.dataset.r; renderChips(); renderFairs(); });
+  });
+
+  const tRow = document.getElementById("typeRow");
+  tRow.innerHTML = TYPES.map(t => `<button type="button" class="chip-btn ${t === activeType ? "active" : ""}" data-t="${t}">${t === "전체" ? "성격 전체" : t}</button>`).join("");
+  tRow.querySelectorAll(".chip-btn").forEach(b => {
+    b.addEventListener("click", () => { activeType = b.dataset.t; renderChips(); renderFairs(); });
+  });
+}
+
+function getFiltered() {
+  const q = query.trim().toLowerCase();
+  return FAIRS.filter(f => {
+    if (activeRegion !== "전체" && f.region !== activeRegion) return false;
+    if (activeType !== "전체" && f.type !== activeType) return false;
+    if (favOnly && !isSaved(f.id)) return false;
+    if (q) {
+      const hay = (f.title + " " + f.region + " " + f.place + " " + f.addr + " " + f.type).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function renderFairs() {
+  const list = getFiltered();
+  document.getElementById("resultCount").textContent = `총 ${list.length}개 행사`;
+  const grid = document.getElementById("fairGrid");
+  if (!list.length) {
+    grid.innerHTML = `<div class="empty">조건에 맞는 박람회가 없습니다. 필터를 넓혀 보세요.</div>`;
+    return;
+  }
+  grid.innerHTML = list.map(f => {
+    const saved = isSaved(f.id);
+    const meta = TYPE_META[f.type] || TYPE_META["대형 전시장"];
+    return `
+      <article class="card">
+        <div class="card-thumb" data-open="${f.id}">
+          <img src="${f.img || meta.img}" alt="${f.place} 대표 이미지">
+          <span class="card-badge ${meta.cls}">${f.type}</span>
+          <button type="button" class="fav-float ${saved ? "saved" : ""}" data-fav="${f.id}" aria-label="찜하기">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <p class="card-place">${f.region} · ${f.place}</p>
+          <h3 class="card-title" data-open="${f.id}">${f.title}</h3>
+          <span class="card-date">${f.date}</span>
+          <p class="card-addr">${f.addr}</p>
+          <p class="card-fit">${f.fit}</p>
+          <div class="card-actions">
+            <button type="button" class="btn-primary" data-open="${f.id}">상세 · 무료 초대권</button>
+            <button type="button" class="btn-ghost" data-fav="${f.id}">${saved ? "저장됨" : "찜"}</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  grid.querySelectorAll("[data-fav]").forEach(el => {
+    el.addEventListener("click", (e) => { e.stopPropagation(); toggleSave(el.dataset.fav); });
+  });
+  grid.querySelectorAll("[data-open]").forEach(el => {
+    el.addEventListener("click", () => openSheet(el.dataset.open));
+  });
+}
+
+const backdrop = document.getElementById("backdrop");
+function openSheet(id) {
+  const f = FAIRS.find(x => x.id === id);
+  if (!f) return;
+  const meta = TYPE_META[f.type] || TYPE_META["대형 전시장"];
+  document.getElementById("sheetImg").src = f.img || meta.img;
+  document.getElementById("sheetRegion").textContent = `${f.region} · ${f.type}`;
+  document.getElementById("sheetTitle").textContent = f.title;
+  document.getElementById("sheetFacts").innerHTML = `
+    <div class="fact-row"><span class="fact-k">일정</span><span class="fact-v">${f.date}</span></div>
+    <div class="fact-row"><span class="fact-k">장소</span><span class="fact-v">${f.addr}</span></div>
+    <div class="fact-row"><span class="fact-k">성격</span><span class="fact-v">${f.type}</span></div>
+    <div class="fact-row"><span class="fact-k">사전예약</span><span class="fact-v">무료 초대권 (접수처 확인)</span></div>
+  `;
+  document.getElementById("sheetFit").innerHTML = `
+    <strong>이런 커플에게 추천</strong><br>${f.fit.replace("추천: ", "")}<br><br>
+    <strong>안 가도 되는 경우</strong><br>${f.skip}
+  `;
+  document.getElementById("sheetLink").href = f.url || FALLBACK_URL;
+  backdrop.classList.add("open");
+  backdrop.setAttribute("aria-hidden", "false");
+}
+function closeSheet() {
+  backdrop.classList.remove("open");
+  backdrop.setAttribute("aria-hidden", "true");
+}
+document.getElementById("sheetClose").addEventListener("click", closeSheet);
+backdrop.addEventListener("click", (e) => { if (e.target === backdrop) closeSheet(); });
+
+const baseInput = document.getElementById("basePrice");
+function renderExtraCalc() {
+  const box = document.getElementById("extraList");
+  box.innerHTML = EXTRA_ITEMS.map(item => {
+    const on = localStorage.getItem(item.id) === "1";
+    return `
+      <label class="check-item">
+        <input type="checkbox" data-extra="${item.id}" data-amt="${item.amt}" ${on ? "checked" : ""}>
+        <span class="check-text">
+          <span class="check-title">${item.title}</span>
+          <span class="check-sub">${item.sub}</span>
+        </span>
+        <span class="check-amt">+${item.amt}만</span>
+      </label>
+    `;
+  }).join("");
+  box.querySelectorAll("input[type='checkbox']").forEach(cb => {
+    cb.addEventListener("change", () => {
+      if (cb.checked) localStorage.setItem(cb.dataset.extra, "1");
+      else localStorage.removeItem(cb.dataset.extra);
+      updateCalcTotal();
+    });
+  });
+  updateCalcTotal();
+}
+function updateCalcTotal() {
+  const base = Math.max(0, Number(baseInput.value) || 0);
+  let extra = 0;
+  EXTRA_ITEMS.forEach(item => { if (localStorage.getItem(item.id) === "1") extra += item.amt; });
+  document.getElementById("baseDisp").textContent = `${base.toLocaleString()}만 원`;
+  document.getElementById("extraDisp").textContent = `+${extra.toLocaleString()}만 원`;
+  document.getElementById("totalDisp").textContent = `${(base + extra).toLocaleString()}만 원`;
+}
+baseInput.addEventListener("input", updateCalcTotal);
+
+const dateInput = document.getElementById("contractDate");
+const placeSelect = document.getElementById("contractPlace");
+dateInput.value = new Date().toISOString().slice(0, 10);
+function updateRefund() {
+  const val = dateInput.value;
+  const out = document.getElementById("refundResult");
+  if (!val) { out.innerHTML = "날짜를 선택해 주세요."; return; }
+  const d = new Date(val + "T00:00:00");
+  d.setDate(d.getDate() + 14);
+  const yyyy = d.getFullYear();
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  const dd = String(d.getDate()).padStart(2, "0");
+  if (placeSelect.value === "expo") {
+    out.innerHTML = `
+      청약철회 확인 마감 기준일(14일)
+      <span class="big-date">${yyyy}년 ${mm}월 ${dd}일까지</span>
+      임시 전시장·박람회장에서 맺은 계약은 방문판매법상 14일 청약철회 대상에 해당할 수 있습니다. 철회 의사는 전화보다 <strong>문자·내용증명 등 기록이 남는 방식</strong>으로 남기세요.
+    `;
+  } else {
+    out.innerHTML = `
+      상설 매장·본사 직접 방문 계약 주의
+      <span class="big-date">14일 청약철회 제외 가능</span>
+      업체 상설 사무실·매장에 직접 찾아가 맺은 일반 계약은 박람회와 달리 법정 14일 청약철회 대상이 아닌 경우가 많습니다. <strong>계약 전 환불·위약금 조항</strong>을 반드시 서면으로 확인하세요.
+    `;
+  }
+}
+dateInput.addEventListener("change", updateRefund);
+placeSelect.addEventListener("change", updateRefund);
+
+function renderChecklist() {
+  const box = document.getElementById("questionList");
+  let done = 0;
+  box.innerHTML = QUESTIONS.map(q => {
+    const on = localStorage.getItem(q.id) === "1";
+    if (on) done++;
+    return `
+      <label class="check-item ${on ? "checked" : ""}">
+        <input type="checkbox" data-q="${q.id}" ${on ? "checked" : ""}>
+        <span class="check-text">
+          <span class="check-title">${q.title}</span>
+          <span class="check-sub">${q.sub}</span>
+        </span>
+      </label>
+    `;
+  }).join("");
+  document.getElementById("checkProgress").textContent = `${done} / ${QUESTIONS.length}`;
+  box.querySelectorAll("input[type='checkbox']").forEach(cb => {
+    cb.addEventListener("change", () => {
+      if (cb.checked) localStorage.setItem(cb.dataset.q, "1");
+      else localStorage.removeItem(cb.dataset.q);
+      renderChecklist();
+    });
+  });
+}
+
+document.getElementById("searchInput").addEventListener("input", (e) => { query = e.target.value; renderFairs(); });
+document.getElementById("favOnlyBtn").addEventListener("click", (e) => {
+  favOnly = !favOnly;
+  e.currentTarget.classList.toggle("active", favOnly);
+  renderFairs();
+});
+
+updateFavCount();
+renderChips();
+renderFairs();
+renderExtraCalc();
+updateRefund();
+renderChecklist();
+</script>
+</body>
+</html>
