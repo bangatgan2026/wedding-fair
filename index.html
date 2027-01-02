@@ -243,18 +243,23 @@ html, body {
 }
 .mode-tab {
   min-height: 48px;
-  border: none;
+  border: 1.5px solid #FECDD3;
   border-radius: 10px;
-  background: transparent;
-  color: var(--ink-2);
+  background: #FFF1F2;
+  color: #0F172A;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 15.5px;
   font-weight: 800;
   cursor: pointer;
   transition: all 0.16s ease;
 }
+.mode-tab:hover:not(.active) {
+  background: #FFE4E6;
+  border-color: #FDA4AF;
+}
 .mode-tab.active {
   background: var(--rose);
+  border-color: var(--rose);
   color: #FFFFFF;
   box-shadow: 0 6px 16px rgba(225, 29, 72, 0.25);
 }
@@ -904,7 +909,7 @@ gtag('config', 'G-1M0D88PL01');
 <main class="wrap">
   <div class="mode-tabs" role="tablist">
     <button type="button" class="mode-tab active" data-panel="fairsPanel">지역별 박람회 (16)</button>
-    <button type="button" class="mode-tab" data-panel="toolsPanel">계약 방어 도구함 (3)</button>
+    <button type="button" class="mode-tab" data-panel="toolsPanel">추가금 계산 · 체크 (3)</button>
   </div>
 
   <!-- PANEL 1 -->
