@@ -881,7 +881,7 @@ gtag('config', 'G-1M0D88PL01');
       <p>무료 초대권 신청부터 스드메 추가금 계산기, 14일 청약철회 날짜까지 한 곳에서 바로 확인하세요.</p>
       <div class="hero-stats">
         <div class="stat-box">
-          <span class="stat-num">15곳</span>
+          <span class="stat-num">16곳</span>
           <span class="stat-lbl">1월 주요 일정</span>
         </div>
         <div class="stat-box">
@@ -922,7 +922,7 @@ gtag('config', 'G-1M0D88PL01');
     </div>
 
     <div class="result-info">
-      <span id="resultCount">총 15개 행사</span>
+      <span id="resultCount">총 16개 행사</span>
       <button type="button" class="fav-toggle" id="favOnlyBtn">찜한 행사 (<span id="favCount">0</span>)</button>
     </div>
 
@@ -1043,7 +1043,8 @@ const FAIRS = [
   { id: "daegu_ssg", img: "v-daegu.jpg", region: "경상·부산", type: "백화점·가전", place: "대구 신세계백화점", date: "2027년 1월 회차 (접수처 확인)", addr: "대구 동구 동부로 149 신세계백화점 대구점 일대", title: "대구 신세계 라모르 웨딩박람회", fit: "추천: 대구·경산권 웨딩홀과 백화점 혼수를 한 번에 비교하려는 분", skip: "일정 확정 전 공식 접수 화면에서 개최 날짜를 확인해 주세요.", url: "https://replyalba.com/pt/Wvaau3BEDF" },
   { id: "pohang_road", img: "v-pohang.jpg", region: "경상·부산", type: "초대전·본사", place: "포항", date: "2027년 1월 회차 (접수처 확인)", addr: "경북 포항시 일대 (세부 장소 접수처 확인)", title: "포항 웨딩로드 웨딩박람회", fit: "추천: 포항·경주권 지역 웨딩홀과 스드메를 집중 비교할 커플", skip: "대구·부산 대형 행사와 달리 지역 밀착 상담에 맞습니다.", url: "https://replyalba.com/pt/FWmprWsWRi" },
   { id: "busan_knn", img: "v-busan.jpg", region: "경상·부산", type: "대형 전시장", place: "부산 KNN 방송국", date: "2027년 1월 회차 (접수처 확인)", addr: "부산 해운대구 센텀서로 30 KNN 일대", title: "부산 웨딩박람회 in KNN 방송국", fit: "추천: 부산·경남권 대표 대형 행사로 폭넓은 홀 비교가 필요한 분", skip: "혼잡을 피하려면 사전예약 후 오전 타임 방문을 권합니다.", url: FALLBACK_URL },
-  { id: "daejeon_hm", img: "venue-dept.jpg", region: "충청·제주", type: "신혼여행·혼수", place: "대전 갤러리아 타임월드", date: "2027년 1월 회차 (접수처 확인)", addr: "대전 서구 대덕대로 211 갤러리아 타임월드 일대", title: "대전 갤러리아 타임월드 신혼여행박람회", fit: "추천: 대전·세종·충청권에서 허니문 견적을 비교하려는 예비부부", skip: "웨딩홀·스드메 전체 상담이 목적이면 종합 박람회를 함께 보세요.", url: "https://replyalba.com/pt/KW37QzDxXA" }
+  { id: "daejeon_hm", img: "venue-dept.jpg", region: "충청·제주", type: "신혼여행·혼수", place: "대전 갤러리아 타임월드", date: "2027년 1월 회차 (접수처 확인)", addr: "대전 서구 대덕대로 211 갤러리아 타임월드 일대", title: "대전 갤러리아 타임월드 신혼여행박람회", fit: "추천: 대전·세종·충청권에서 허니문 견적을 비교하려는 예비부부", skip: "웨딩홀·스드메 전체 상담이 목적이면 종합 박람회를 함께 보세요.", url: "https://replyalba.com/pt/KW37QzDxXA" },
+  { id: "wonju_ak", img: "v-wonju.jpg", region: "강원", type: "백화점·가전", place: "원주 AK플라자 LG전자", date: "2027.01.23(토) ~ 01.24(일)", addr: "강원 원주시 AK플라자 원주점 일대 (세부 장소 접수처 확인)", title: "원주 AK백화점 레브웨딩박람회", fit: "추천: 원주·강원권 웨딩홀과 백화점 혼수·가전을 한 번에 비교할 커플", skip: "서울·수도권 예식 준비 중이면 서울 대형 행사가 선택지가 많습니다.", url: "https://replyalba.com/pt/wFMMCzSkB1" }
 ];
 
 const EXTRA_ITEMS = [
@@ -1065,7 +1066,7 @@ const QUESTIONS = [
   { id: "q7", title: "오늘 당장 계약하지 않고 집에 가서 비교해도 되나요?", sub: "부담 없이 비교하라고 안내하는 곳이 보통 훨씬 투명합니다." }
 ];
 
-const REGIONS = ["전체", "서울", "경기·인천", "경상·부산", "충청·제주"];
+const REGIONS = ["전체", "서울", "경기·인천", "경상·부산", "충청·제주", "강원"];
 const TYPES = ["전체", "대형 전시장", "백화점·가전", "신혼여행·혼수", "초대전·본사"];
 
 let activeRegion = "전체";
